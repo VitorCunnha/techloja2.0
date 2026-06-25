@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechLoja 2.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">
+      <h1>TechLoja 2.0</h1>
+      <p>Os melhores produtos de tecnologia</p>
+    </div>
+
+    <div class="acoes-topo">
+      <input type="text" id="busca" placeholder="Buscar produtos...">
+      <button id="btn-carrinho" class="btn-carrinho">
+        Carrinho (<span id="contador-carrinho">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Bem-vindo à TechLoja</h2>
+      <p>Explore nossa seleção de produtos e monte seu setup ideal.</p>
+    </section>
+
+    <section class="filtros">
+      <button class="filtro ativo" data-categoria="todos">Todos</button>
+      <button class="filtro" data-categoria="notebook">Notebooks</button>
+      <button class="filtro" data-categoria="smartphone">Smartphones</button>
+      <button class="filtro" data-categoria="acessorio">Acessórios</button>
+    </section>
+
+    <section id="lista-produtos" class="grade-produtos"></section>
+  </main>
+
+  <div id="modal-carrinho" class="modal escondido">
+    <div class="modal-conteudo">
+      <div class="modal-topo">
+        <h2>Seu Carrinho</h2>
+        <button id="fechar-carrinho" class="fechar">&times;</button>
+      </div>
+
+      <div id="itens-carrinho" class="itens-carrinho"></div>
+
+      <div class="resumo-carrinho">
+        <h3>Total: R$ <span id="total-carrinho">0.00</span></h3>
+        <button id="finalizar-pedido" class="btn-finalizar">Finalizar Pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
